@@ -2,10 +2,11 @@
 
 ## 🤹 Meeting
 
-[2021/02/17](Meeting_20210217)
+[🗒 2021/02/17 1차 회의](Meeting_20210127)
+[🤔 2021/02/04 1차 회고](Retro_20210204)
 
 ## 🐾 Template
 
-[회의록 템플릿](Discussion_Template)
+[회의록 템플릿](Meeting_Template)
 
 [회고록 템플릿](Retrospective_Template)
